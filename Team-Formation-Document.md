@@ -13,8 +13,8 @@ Pancake Studios
 |Sam Mackenzie|Second-year|History|Writer|
 
 **Nominations:**
-- Producer:
-- Lead Designer:
+- Producer: Shelly Xue
+- Lead Designer: Fangyang Li
 ## Preferred EP
 We prefer Jeff Cho as our Executive Producer because he is a programmer and can help with some important decision making within our group and help with problem-solving where needed.
 ## Collaboration Plan
