@@ -5,7 +5,7 @@
 |Nominate the Producer and Lead Designer|✓|
 |Discuss the Ground Rules|✓|
 |Discuss the Conflict Resolution Strategy|✓|
-|Discuss the Initial Ideas|Maybe solving murders cases game?|
+|Discuss the Initial Ideas|Maybe a crime-solving game?|
 
 ### September 12, 2020
 | Planning | Actual Progress |
